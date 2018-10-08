@@ -30,3 +30,11 @@
   - [ ] Monster Type - _unassigned_
   - [ ] Customer Request - _unassigned_
   - [ ] Completed Job - _unassigned_
+
+## Notes
+
+Every team member should work with different entities on different parts of the project (e.g. member 1 will create implementation of DAO for entity A, but member 2 will create unit test for entity A).
+
+In every class there will  be javadoc @author with the name of the class author.
+
+The project needs to be buildable using maven both on Windows and Linux.
