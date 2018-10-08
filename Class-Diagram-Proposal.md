@@ -28,4 +28,4 @@ Once a job has been resolved, it is assigned a CompletedJob note. This contains 
 
 ### Notes
 
-Note that this is a preliminary proposal, nothing is set in stone and comments/modifications are welcome.
+Note that this is a preliminary, **incomplete**, proposal, nothing is set in stone and comments/modifications are welcome.
