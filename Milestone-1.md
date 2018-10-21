@@ -3,19 +3,19 @@
 ### Wiki/Docs
 - [ ] Add use case diagram (at least two user roles)
 - [ ] Add class diagram:
-  - [ ] Classes:
-    - [ ] Hero - _unassigned_
-    - [ ] Monster Type - _unassigned_
-    - [ ] Customer Request - _unassigned_
-    - [ ] Completed Job - _unassigned_
-  - [ ] Class associations
+  - [x] Classes:
+    - [x] Hero
+    - [x] Monster
+    - [x] Quest
+    - [x] Skill
+    - [x] Class associations
 
 ### Implementation
 - [ ] Classes:
   - [ ] Hero - _unassigned_
-  - [ ] Monster Type - _unassigned_
-  - [ ] Customer Request - _unassigned_
-  - [ ] Completed Job - _unassigned_
+  - [ ] Monster - _Michal Pavuk_
+  - [ ] Quest - _Vojta Krajnansky_
+  - [ ] Skill - _unassigned_
 
 - [ ] DAO Layer Interface
 
