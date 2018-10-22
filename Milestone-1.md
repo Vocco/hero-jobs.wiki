@@ -12,10 +12,10 @@
 
 ### Implementation
 - [ ] Classes:
-  - [ ] Hero - _unassigned_
-  - [ ] Monster - _Michal Pavuk_
+  - [ ] Hero - _Metodej Klang_
+  - [ ] Monster - _Jakub Strmen_
   - [ ] Quest - _Vojta Krajnansky_
-  - [ ] Skill - _unassigned_
+  - [x] Skill - _Michal Pavuk_
 
 - [ ] DAO Layer Interface
 
