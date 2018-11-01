@@ -21,12 +21,12 @@
 
 - [ ] JPA Implementation of the DAO Classes (CRUD)
   - [ ] Hero - _Vojta Krajnansky_
-  - [ ] Monster Type - _unassigned_
+  - [ ] Monster Type - _Michal Pavúk_
   - [ ] Customer Request - _unassigned_
   - [ ] Completed Job - _unassigned_
 
 - [ ] Unit tests for DAO Classes (in-memory DB)
-  - [ ] Hero - _unassigned_
+  - [ ] Hero - _Michal Pavúk_
   - [ ] Monster Type - _unassigned_
   - [ ] Customer Request - _unassigned_
   - [ ] Completed Job - _unassigned_
