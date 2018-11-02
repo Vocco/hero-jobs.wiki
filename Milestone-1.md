@@ -23,7 +23,7 @@
   - [ ] Hero - _Vojta Krajnansky_
   - [ ] Monster Type - _Michal Pavúk_
   - [ ] Quest - _Metoděj Klang_
-  - [ ] Completed Job - _unassigned_
+  - [ ] Completed Job - _Jakub Strmen_
 
 - [ ] Unit tests for DAO Classes (in-memory DB)
   - [ ] Hero - _Michal Pavúk_
