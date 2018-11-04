@@ -27,9 +27,9 @@
 
 - [ ] Unit tests for DAO Classes (in-memory DB)
   - [ ] Hero - _Michal Pavúk_
-  - [ ] Monster Type - _unassigned_
-  - [ ] Customer Request - _unassigned_
-  - [ ] Completed Job - _unassigned_
+  - [ ] Monster - _Vojta Krajnansky_
+  - [ ] Quest - _unassigned_
+  - [ ] Skill - _unassigned_
 
 ## Notes
 
