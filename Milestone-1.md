@@ -17,11 +17,11 @@
   - [x] Quest - _Vojta Krajnansky_
   - [x] Skill - _Michal Pavuk_
 
-- [ ] DAO Layer Interface
+- [x] DAO Layer Interface
 
 - [ ] JPA Implementation of the DAO Classes (CRUD)
-  - [ ] Hero - _Vojta Krajnansky_
-  - [ ] Monster Type - _Michal Pavúk_
+  - [x] Hero - _Vojta Krajnansky_
+  - [x] Monster Type - _Michal Pavúk_
   - [ ] Quest - _Metoděj Klang_
   - [ ] Skill - _Jakub Strmen_
 
