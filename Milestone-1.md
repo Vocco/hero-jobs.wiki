@@ -28,7 +28,7 @@
 - [ ] Unit tests for DAO Classes (in-memory DB)
   - [ ] Hero - _Michal Pavúk_
   - [ ] Monster - _Vojta Krajnansky_
-  - [ ] Quest - _unassigned_
+  - [ ] Quest - _Jakub Strmen_
   - [ ] Skill - _unassigned_
 
 ## Notes
