@@ -22,14 +22,14 @@
 - [ ] JPA Implementation of the DAO Classes (CRUD)
   - [x] Hero - _Vojta Krajnansky_
   - [x] Monster Type - _Michal Pavúk_
-  - [ ] Quest - _Metoděj Klang_
+  - [x] Quest - _Metoděj Klang_
   - [ ] Skill - _Jakub Strmen_
 
 - [ ] Unit tests for DAO Classes (in-memory DB)
   - [ ] Hero - _Michal Pavúk_
   - [ ] Monster - _Vojta Krajnansky_
   - [ ] Quest - _Jakub Strmen_
-  - [ ] Skill - _unassigned_
+  - [ ] Skill - _Metoděj Klang_
 
 ## Notes
 
